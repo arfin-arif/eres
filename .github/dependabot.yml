@@ -4,7 +4,4 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 0
-    labels:
-      - "dependencies"
-      - "security"
+    open-pull-requests-limit: 5
